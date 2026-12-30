@@ -91,10 +91,5 @@ Lower WAPE is better. Tied WAPE values receive the same rank.
 
 The workbook is retained as the original source reference; the notebook reads the lightweight CSV for its normal run.
 
-## Notes
 
-The project intentionally keeps model implementations visible in `ts1.ipynb`, making it suitable for learning, review, and experimentation. To add a new model, place it in the forecast-generation section, register its forecast column in the shared method dictionary, and include it in the common evaluation table.
 
-## License
-
-No license has been specified yet. Add one before distributing the project publicly.
